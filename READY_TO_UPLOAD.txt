@@ -1,0 +1,90 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    READY TO UPLOAD TO GITHUB                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Repository: https://github.com/tanuj-cmd-15/audio_processing.git
+
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP 1: Open Git Bash or Terminal in this directory
+
+STEP 2: Copy and paste these commands ONE BY ONE:
+
+───────────────────────────────────────────────────────────────────────────────
+
+git init
+
+───────────────────────────────────────────────────────────────────────────────
+
+git add .
+
+───────────────────────────────────────────────────────────────────────────────
+
+git commit -m "Initial commit: Audio Deepfake Detection Dataset Builder"
+
+───────────────────────────────────────────────────────────────────────────────
+
+git branch -M main
+
+───────────────────────────────────────────────────────────────────────────────
+
+git remote add origin https://github.com/tanuj-cmd-15/audio_processing.git
+
+───────────────────────────────────────────────────────────────────────────────
+
+git push -u origin main
+
+───────────────────────────────────────────────────────────────────────────────
+
+OR USE THIS SINGLE COMMAND (copy everything on one line):
+
+git init && git add . && git commit -m "Initial commit: Audio Deepfake Detection Dataset Builder" && git branch -M main && git remote add origin https://github.com/tanuj-cmd-15/audio_processing.git && git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+
+WHAT WILL BE UPLOADED (25 files, ~250 KB):
+
+✓ 8 Python scripts (.py)
+✓ 11 Documentation files (.md)
+✓ 4 Configuration files (.txt, .json, .gitignore)
+✓ 2 Helper files (.sh, .txt)
+
+WHAT WILL NOT BE UPLOADED:
+
+✗ All dataset folders (dataset1/, dataset2/, etc.)
+✗ All audio files (.wav, .mp3, etc.)
+✗ Source folders (real recordings/, AI Genrated audio/, voice clone/)
+✗ Analysis files (detailed_audio_analysis.json)
+✗ Python cache (__pycache__/)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+AFTER UPLOAD:
+
+1. Visit: https://github.com/tanuj-cmd-15/audio_processing
+2. Verify README.md displays correctly
+3. Check all files are present
+4. Confirm NO audio or dataset files were uploaded
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+
+If "remote origin already exists":
+  git remote remove origin
+  git remote add origin https://github.com/tanuj-cmd-15/audio_processing.git
+
+If repository already has content:
+  git pull origin main --allow-unrelated-histories
+  git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+
+FUTURE UPDATES:
+
+To push changes later:
+  git add .
+  git commit -m "Description of changes"
+  git push
+
+═══════════════════════════════════════════════════════════════════════════════

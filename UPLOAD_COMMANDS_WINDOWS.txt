@@ -1,0 +1,72 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║              GITHUB UPLOAD - WINDOWS POWERSHELL COMMANDS                     ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Repository: https://github.com/tanuj-cmd-15/audio_processing.git
+
+═══════════════════════════════════════════════════════════════════════════════
+
+OPTION 1: RUN COMMANDS ONE BY ONE (RECOMMENDED)
+───────────────────────────────────────────────────────────────────────────────
+
+Copy and paste each command separately:
+
+git init
+
+git add .
+
+git commit -m "Initial commit: Audio Deepfake Detection Dataset Builder"
+
+git branch -M main
+
+git remote add origin https://github.com/tanuj-cmd-15/audio_processing.git
+
+git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+
+OPTION 2: SINGLE COMMAND FOR POWERSHELL
+───────────────────────────────────────────────────────────────────────────────
+
+Copy this entire line (uses semicolons for PowerShell):
+
+git init; git add .; git commit -m "Initial commit: Audio Deepfake Detection Dataset Builder"; git branch -M main; git remote add origin https://github.com/tanuj-cmd-15/audio_processing.git; git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+
+OPTION 3: USE GIT BASH (IF INSTALLED)
+───────────────────────────────────────────────────────────────────────────────
+
+If you have Git Bash installed, open Git Bash and use this command:
+
+git init && git add . && git commit -m "Initial commit: Audio Deepfake Detection Dataset Builder" && git branch -M main && git remote add origin https://github.com/tanuj-cmd-15/audio_processing.git && git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+
+WHAT WILL BE UPLOADED:
+
+✓ 8 Python scripts
+✓ 13 Documentation files  
+✓ 4 Configuration files
+✓ Total: ~250 KB
+
+WHAT WILL NOT BE UPLOADED:
+
+✗ Dataset folders (several GB)
+✗ Audio files (.wav, .mp3, etc.)
+✗ Source audio folders
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+
+If you get "remote origin already exists":
+  git remote remove origin
+  git remote add origin https://github.com/tanuj-cmd-15/audio_processing.git
+  git push -u origin main
+
+If repository already has content:
+  git pull origin main --allow-unrelated-histories
+  git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════

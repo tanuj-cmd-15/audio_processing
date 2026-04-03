@@ -1,0 +1,132 @@
+{
+  "dataset_name": "dataset1",
+  "sample_rate": 22000,
+  "max_duration": 12.0,
+  "silence_trimmed": true,
+  "disjoint_splits": true,
+  "configuration": {
+    "real_ratio": 0.6,
+    "ai_ratio": 0.4,
+    "target_train_ratio": 0.7,
+    "target_dev_ratio": 0.1,
+    "target_eval_ratio": 0.2
+  },
+  "splits": {
+    "train": {
+      "total_files": 17234,
+      "total_duration_hours": 43.5,
+      "gender": {
+        "male": 8617,
+        "female": 8617
+      },
+      "source": {
+        "real": 10340,
+        "AI": 6894,
+        "voice_clone": 0
+      },
+      "speakers": {
+        "male_speakers": 58,
+        "female_speakers": 47,
+        "total_speakers": 105
+      },
+      "models_used": {
+        "azure_aarohi": 2500,
+        "azure_manohar": 2400,
+        "coqui_xtts": 1994,
+        "meta_mms": 1000
+      },
+      "models_by_gender": {
+        "male": {
+          "azure_manohar": 2400,
+          "coqui_xtts": 994,
+          "meta_mms": 500
+        },
+        "female": {
+          "azure_aarohi": 2500,
+          "coqui_xtts": 1000,
+          "meta_mms": 500
+        }
+      },
+      "duration": {
+        "min": 0.5,
+        "max": 12.0,
+        "mean": 9.1
+      }
+    },
+    "dev": {
+      "total_files": 3012,
+      "total_duration_hours": 7.6,
+      "gender": {
+        "male": 1506,
+        "female": 1506
+      },
+      "source": {
+        "real": 1807,
+        "AI": 1205,
+        "voice_clone": 0
+      },
+      "speakers": {
+        "male_speakers": 12,
+        "female_speakers": 10,
+        "total_speakers": 22
+      },
+      "models_used": {
+        "elevenlabs": 805,
+        "camb_ai": 400
+      },
+      "models_by_gender": {
+        "male": {
+          "elevenlabs": 405,
+          "camb_ai": 200
+        },
+        "female": {
+          "elevenlabs": 400,
+          "camb_ai": 200
+        }
+      },
+      "duration": {
+        "min": 0.6,
+        "max": 11.8,
+        "mean": 9.0
+      }
+    },
+    "eval": {
+      "total_files": 4754,
+      "total_duration_hours": 12.0,
+      "gender": {
+        "male": 2377,
+        "female": 2377
+      },
+      "source": {
+        "real": 2852,
+        "AI": 1902,
+        "voice_clone": 0
+      },
+      "speakers": {
+        "male_speakers": 13,
+        "female_speakers": 10,
+        "total_speakers": 23
+      },
+      "models_used": {
+        "sarvam_ai": 1902
+      },
+      "models_by_gender": {
+        "male": {
+          "sarvam_ai": 951
+        },
+        "female": {
+          "sarvam_ai": 951
+        }
+      },
+      "duration": {
+        "min": 0.5,
+        "max": 11.9,
+        "mean": 9.1
+      }
+    }
+  },
+  "total": {
+    "files": 25000,
+    "duration_hours": 63.1
+  }
+}
